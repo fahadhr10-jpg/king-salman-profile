@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>الملك سلمان بن عبدالعزيز آل سعود</title>
+  <meta name="claude:search" content="صفحة تعريفية باللغة العربية عن الملك سلمان بن عبدالعزيز آل سعود وأبرز إنجازاته، مع جدول معلومات وخط زمني وبطاقات إنجازات وزر معلومة عشوائية. مشروع مدرسي لمادة المهارات الرقمية بتصميم أخضر وذهبي.">
+
+  <!--
+    ===== ملاحظة مهمة عن الصور =====
+    1) أنشئي مجلدًا باسم images بجانب هذا الملف.
+    2) احفظي الصور داخله بالأسماء التالية:
+       king_salman.jpg   : صورة الملك سلمان (الغلاف والنبذة)
+       haramain.jpg      : صورة الحرمين الشريفين
+       riyadh.jpg        : صورة مدينة الرياض / برج المملكة
+       vision2030.jpg    : صورة رؤية 2030
+       humanitarian.jpg  : صورة العمل الإنساني
+       digital.jpg       : صورة التحول الرقمي
+    إذا لم تُوجد الصورة تظهر بدلها بطاقة جميلة بالأيقونة تلقائيًا.
+  -->
+
+  <style>
+    :root {
+      --green: #006c35;
+      --dark:  #0b3d24;
+      --gold:  #c9a24b;
+      --light: #f4f8f5;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: Tahoma, Arial, sans-serif;
+      background: var(--light);
+      color: #1d2b22;
+      line-height: 1.9;
+    }
+
+    /* ===== شريط التنقل ===== */
+    nav {
+      position: sticky; top: 0; z-index: 10;
+      background: rgba(11, 61, 36, .96);
+      text-align: center;
+      box-shadow: 0 2px 10px rgba(0,0,0,.25);
+    }
+    nav a {
+      display: inline-block;
+      color: #fff; text-decoration: none;
+      padding: 14px 18px;
+      border-bottom: 3px solid transparent;
+      transition: .2s;
+    }
+    nav a:hover { color: var(--gold); border-bottom-color: var(--gold); }
+
+    /* ===== الغلاف ===== */
+    .hero {
+      background:
+        linear-gradient(135deg, rgba(0,108,53,.95), rgba(11,61,36,.97)),
+        url("images/riyadh.jpg") center/cover;
+      color: #fff;
+      padding: 50px 20px;
+    }
+    .hero-inner {
+      max-width: 1000px; margin: auto;
+      display: flex; align-items: center; justify-content: center;
+      gap: 35px; flex-wrap: wrap;
+    }
+    .hero-text { flex: 1 1 320px; text-align: center; }
+    .hero-text .tag {
+      display: inline-block;
+      background: var(--gold); color: var(--dark);
+      font-weight: bold; padding: 4px 16px; border-radius: 20px;
+      margin-bottom: 12px;
+    }
+    .hero-text h1 { font-size: 2.3rem; line-height: 1.5; margin-bottom: 8px; }
+    .hero-text p  { font-size: 1.15rem; opacity: .92; }
+
+    /* ===== إطار الصور (مع بديل عند غياب الصورة) ===== */
+    .photo {
+      position: relative; overflow: hidden;
+      background: linear-gradient(135deg, #0f7a43, #0b3d24);
+      display: flex; align-items: center; justify-content: center;
+      color: #fff; font-size: 3rem;
+    }
+    .photo img {
+      position: absolute; inset: 0;
+      width: 100%; height: 100%; object-fit: cover;
+    }
+    .portrait {
+      width: 230px; height: 290px;
+      border-radius: 18px;
+      border: 5px solid var(--gold);
+      box-shadow: 0 8px 25px rgba(0,0,0,.4);
+    }
+
+    main { max-width: 1000px; margin: 30px auto; padding: 0 15px; }
+
+    section {
+      background: #fff;
+      border-radius: 16px;
+      padding: 26px;
+      margin-bottom: 26px;
+      box-shadow: 0 3px 12px rgba(0,0,0,.08);
+    }
+    section h2 {
+      color: var(--green);
+      font-size: 1.6rem;
+      margin-bottom: 16px;
+      padding-bottom: 8px;
+      border-bottom: 3px solid var(--gold);
+      display: inline-block;
+    }
+
+    /* ===== النبذة ===== */
+    .about-grid { display: flex; gap: 22px; flex-wrap: wrap; align-items: flex-start; }
+    .about-grid .photo { width: 220px; height: 270px; border-radius: 14px; }
+    .about-grid .info { flex: 1 1 320px; }
+
+    table { width: 100%; border-collapse: collapse; margin-top: 14px; }
+    th, td { padding: 10px 12px; text-align: right; }
+    th { background: #e4f1e9; color: var(--dark); width: 34%; }
+    tr:nth-child(even) td { background: #f7fbf8; }
+    th, td { border: 1px solid #d3e4d9; }
+
+    /* ===== الأرقام ===== */
+    .stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 14px; }
+    .stat {
+      background: linear-gradient(135deg, var(--green), var(--dark));
+      color: #fff; text-align: center;
+      border-radius: 14px; padding: 18px 10px;
+    }
+    .stat b { display: block; font-size: 2rem; color: var(--gold); }
+
+    /* ===== الخط الزمني ===== */
+    ul.timeline { list-style: none; border-right: 4px solid var(--green); padding-right: 24px; }
+    ul.timeline li {
+      position: relative; margin-bottom: 16px;
+      background: var(--light); padding: 10px 14px; border-radius: 10px;
+    }
+    ul.timeline li::before {
+      content: ""; position: absolute; right: -35px; top: 14px;
+      width: 16px; height: 16px; border-radius: 50%;
+      background: var(--gold); border: 3px solid var(--green);
+    }
+    ul.timeline b { color: var(--green); }
+
+    /* ===== بطاقات الإنجازات ===== */
+    .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; }
+    .card {
+      background: #fff; border-radius: 14px; overflow: hidden;
+      box-shadow: 0 3px 12px rgba(0,0,0,.12);
+      transition: transform .25s, box-shadow .25s;
+    }
+    .card:hover { transform: translateY(-6px); box-shadow: 0 10px 22px rgba(0,0,0,.2); }
+    .card .photo { height: 170px; }
+    .card .body { padding: 16px; }
+    .card h3 { color: var(--dark); margin-bottom: 6px; }
+
+    /* ===== الصفات ===== */
+    .traits { display: flex; flex-wrap: wrap; gap: 12px; }
+    .trait {
+      background: #e4f1e9; color: var(--dark);
+      padding: 10px 20px; border-radius: 30px; font-weight: bold;
+      border: 2px solid var(--green);
+    }
+
+    /* ===== الجزء التفاعلي ===== */
+    .interactive { text-align: center; }
+    button {
+      background: var(--green); color: #fff; border: none;
+      padding: 12px 30px; border-radius: 30px;
+      font-size: 1.05rem; cursor: pointer; transition: .2s;
+    }
+    button:hover { background: var(--gold); color: var(--dark); }
+    #quote {
+      margin: 18px auto 0; max-width: 600px; min-height: 30px;
+      font-weight: bold; color: var(--dark);
+      background: #fff8e3; border-radius: 12px; padding: 12px;
+    }
+
+    /* ===== التذييل ===== */
+    footer {
+      background: var(--dark); color: #fff;
+      text-align: center; padding: 26px 15px;
+      border-top: 5px solid var(--gold);
+    }
+    footer .student { font-size: 1.15rem; font-weight: bold; color: var(--gold); }
+
+    @media (max-width: 600px) {
+      .hero-text h1 { font-size: 1.6rem; }
+      .portrait { width: 180px; height: 230px; }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- ===== التنقل ===== -->
+  <nav>
+    <a href="#about">نبذة</a>
+    <a href="#numbers">بالأرقام</a>
+    <a href="#timeline">محطات</a>
+    <a href="#achievements">الإنجازات</a>
+    <a href="#traits">الصفات</a>
+    <a href="#fact">هل تعلم؟</a>
+  </nav>
+
+  <!-- ===== الغلاف ===== -->
+  <header class="hero">
+    <div class="hero-inner">
+      <div class="photo portrait" data-group="king">
+        👑
+        <img src="images/king_salman.jpg" alt="صورة الملك سلمان بن عبدالعزيز" onerror="this.style.display='none'">
+      </div>
+      <div class="hero-text">
+        <span class="tag">مشروع مادة المهارات الرقمية</span>
+        <h1>الملك سلمان بن عبدالعزيز آل سعود</h1>
+        <p>خادم الحرمين الشريفين – ملك المملكة العربية السعودية</p>
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ===== نبذة ===== -->
+    <section id="about">
+      <h2>نبذة تعريفية</h2>
+      <div class="about-grid">
+        <div class="photo" data-group="king">
+          🇸🇦
+          <img src="images/king_salman.jpg" alt="الملك سلمان" onerror="this.style.display='none'">
+        </div>
+        <div class="info">
+          <p>
+            الملك سلمان بن عبدالعزيز هو سابع ملوك المملكة العربية السعودية، وأحد أبناء
+            الملك المؤسس عبدالعزيز بن عبدالرحمن آل سعود. تولّى الحكم عام 2015م
+            بعد وفاة أخيه الملك عبدالله بن عبدالعزيز، وقاد المملكة نحو مرحلة جديدة من
+            التنمية والتطوير.
+          </p>
+          <table>
+            <tr><th>الاسم</th><td>سلمان بن عبدالعزيز آل سعود</td></tr>
+            <tr><th>تاريخ الميلاد</th><td>31 ديسمبر 1935م</td></tr>
+            <tr><th>مكان الميلاد</th><td>مدينة الرياض</td></tr>
+            <tr><th>الوالد</th><td>الملك المؤسس عبدالعزيز بن عبدالرحمن آل سعود</td></tr>
+            <tr><th>تولّي الحكم</th><td>23 يناير 2015م (3 ربيع الآخر 1436هـ)</td></tr>
+            <tr><th>اللقب</th><td>خادم الحرمين الشريفين</td></tr>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== بالأرقام ===== -->
+    <section id="numbers">
+      <h2>بالأرقام</h2>
+      <div class="stats">
+        <div class="stat"><b>1935م</b>سنة الميلاد</div>
+        <div class="stat"><b>2015م</b>سنة تولّي الحكم</div>
+        <div class="stat"><b>2016م</b>إطلاق رؤية 2030</div>
+        <div class="stat"><b>7</b>ترتيبه بين ملوك المملكة</div>
+      </div>
+    </section>
+
+    <!-- ===== الخط الزمني ===== -->
+    <section id="timeline">
+      <h2>محطات في حياته</h2>
+      <ul class="timeline">
+        <li><b>1935م:</b> وُلد في مدينة الرياض.</li>
+        <li><b>1955م تقريبًا:</b> تولّى إمارة منطقة الرياض، وبقي فيها قرابة نصف قرن، وشهدت المنطقة في تلك الفترة نهضة عمرانية كبيرة.</li>
+        <li><b>2011م:</b> عُيّن وزيرًا للدفاع.</li>
+        <li><b>2012م:</b> أصبح وليًّا للعهد.</li>
+        <li><b>2015م:</b> بويع ملكًا للمملكة العربية السعودية.</li>
+        <li><b>2016م:</b> أُطلقت رؤية السعودية 2030 في عهده.</li>
+      </ul>
+    </section>
+
+    <!-- ===== الإنجازات ===== -->
+    <section id="achievements">
+      <h2>أبرز إنجازاته</h2>
+      <div class="cards">
+
+        <div class="card">
+          <div class="photo">🌟<img src="images/vision2030.jpg" alt="رؤية السعودية 2030" onerror="this.style.display='none'"></div>
+          <div class="body">
+            <h3>رؤية السعودية 2030</h3>
+            <p>أُطلقت الرؤية في عهده لتنويع الاقتصاد وتقليل الاعتماد على النفط، وبناء مجتمع حيوي واقتصاد مزدهر ووطن طموح.</p>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="photo">🕋<img src="images/haramain.jpg" alt="الحرمان الشريفان" onerror="this.style.display='none'"></div>
+          <div class="body">
+            <h3>خدمة الحرمين الشريفين</h3>
+            <p>اهتمّ بتوسعة الحرمين الشريفين وتطوير الخدمات المقدَّمة للحجاج والمعتمرين والزائرين.</p>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="photo">🤝<img src="images/humanitarian.jpg" alt="العمل الإنساني" onerror="this.style.display='none'"></div>
+          <div class="body">
+            <h3>العمل الإنساني</h3>
+            <p>أُنشئ في عهده مركز الملك سلمان للإغاثة والأعمال الإنسانية لمساعدة المحتاجين والمتضررين حول العالم.</p>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="photo">🏙️<img src="images/riyadh.jpg" alt="مدينة الرياض" onerror="this.style.display='none'"></div>
+          <div class="body">
+            <h3>التطوير العمراني</h3>
+            <p>دعم مشاريع كبرى مثل مترو الرياض، وحديقة الملك سلمان في الرياض، ومشروعات المدن الحديثة.</p>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="photo">👩‍🎓<img src="images/women_youth.jpg" alt="تمكين المرأة والشباب" onerror="this.style.display='none'"></div>
+          <div class="body">
+            <h3>تمكين المرأة والشباب</h3>
+            <p>صدرت في عهده قرارات لتمكين المرأة، منها السماح لها بقيادة السيارة عام 2018م، وزيادة مشاركة الشباب والمرأة في سوق العمل.</p>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="photo">💻<img src="images/digital.jpg" alt="التحول الرقمي" onerror="this.style.display='none'"></div>
+          <div class="body">
+            <h3>التحول الرقمي</h3>
+            <p>شهد عهده توسّعًا كبيرًا في الخدمات الحكومية الإلكترونية، ودعم الابتكار والذكاء الاصطناعي والتقنية.</p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ===== الصفات ===== -->
+    <section id="traits">
+      <h2>من صفاته</h2>
+      <div class="traits">
+        <span class="trait">⚖️ الحكمة والحزم</span>
+        <span class="trait">⏰ الدقة والانضباط</span>
+        <span class="trait">📚 حب العلم والتاريخ</span>
+        <span class="trait">❤️ العمل الخيري</span>
+      </div>
+    </section>
+
+    <!-- ===== هل تعلم؟ ===== -->
+    <section id="fact" class="interactive">
+      <h2>هل تعلم؟</h2>
+      <p>اضغط على الزر لتظهر لك معلومة عن الملك سلمان:</p>
+      <br>
+      <button onclick="showFact()">اعرض معلومة ✨</button>
+      <p id="quote"></p>
+    </section>
+
+  </main>
+
+  <!-- ===== التذييل ===== -->
+  <footer>
+    <p class="student">إعداد الطالبة: لين فهد الحسن</p>
+    <p>الصف: 1/1 – الأول الثانوي &nbsp;|&nbsp; مادة المهارات الرقمية</p>
+  </footer>
+
+  <script>
+    // مصفوفة المعلومات
+    var facts = [
+      "وُلد الملك سلمان في مدينة الرياض عام 1935م.",
+      "تولّى الملك سلمان إمارة منطقة الرياض قرابة نصف قرن.",
+      "بويع الملك سلمان ملكًا للمملكة في 23 يناير 2015م.",
+      "أُطلقت رؤية السعودية 2030 في عهد الملك سلمان.",
+      "يحمل الملك سلمان لقب خادم الحرمين الشريفين.",
+      "أُنشئ مركز الملك سلمان للإغاثة والأعمال الإنسانية في عهده."
+    ];
+
+    // دالة تعرض معلومة عشوائية
+    function showFact() {
+      var index = Math.floor(Math.random() * facts.length);
+      document.getElementById("quote").innerText = facts[index];
+    }
+
+  </script>
+
+</body>
+</html>
